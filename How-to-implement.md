@@ -13,6 +13,18 @@ Base view is your UI, here you decide what to do with all the data presenter has
 ### Implementing the classes
 Ok, you got the idea of the ilustris system, but how you can start, without any example of its usage? So here is a little bit of its implementation on 
 [Motiv](https://github.com/CaioProgramming/Motiv)
+
+* Bean implementation:
+> ` data class Quote(
+        var quote: String = "",
+        var author: String = "",
+        var style: String = DEFAULT_STYLE_ID,
+        val data: Date = Date(),
+        var userID: String = "",
+        var isReport: Boolean = false,
+        var likes: ArrayList<String> = ArrayList(),
+        override var id: String = "") : BaseBean(id) `
+
 * View implementation:
 > `
 class QuotesListBinder(override val viewBind: QuoteRecyclerBinding, useInit: Boolean = true) : BaseView<Quote>() {
