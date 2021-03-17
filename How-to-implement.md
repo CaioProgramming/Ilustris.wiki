@@ -10,6 +10,9 @@ Base presenter is the gate between your model and your view(just like our old MV
 ### BaseView usage
 Base view is your UI, here you decide what to do with all the data presenter has given to you.
 
+### BaseBean usage
+Base bean is your data class, it's like an json mapper, you have only to abstract all the data you want and write it on the class and obsviouly never forget that you need to give and id field to your data class.
+
 ### Implementing the classes
 Ok, you got the idea of the ilustris system, but how you can start, without any example of its usage? So here is a little bit of its implementation on 
 [Motiv](https://github.com/CaioProgramming/Motiv)
