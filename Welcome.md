@@ -1,0 +1,1 @@
+Welcome to the Ilustris wiki! Here you will have all the required documentation(or at least all we have written until today :P) feel free to explore all everything, and if you have suggestions or found an issue you can open an open an issue, we will try to solve faster that we can
