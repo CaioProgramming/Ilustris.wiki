@@ -1,5 +1,6 @@
-# Model details
-You've seen the idea of base model before, here its a list of functions it has already, so if you want to implement something new or even give an idea just check this section to see if it already has.
+# Service details
+## Service class deals with all firebase simple functions, like save, edit, delete, query and can upload data to storage too(We're working to make possible to delete files too).
+The service functions:
 * ` fun addData(data: T, forcedID: String? = null)`_adds data to firestore, forcedID is used when you want to have a document with a specific ID._
 * ` fun editData(data:T)` _update current data on firestore_
 * ` fun deleteData(id: String)` _delete data on firestore_
