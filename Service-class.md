@@ -1,5 +1,4 @@
-# Service details
-## Service class deals with all firebase simple functions, like save, edit, delete, query and can upload data to storage too(We're working to make possible to delete files too).
+### Service class deals with all firebase simple functions, like save, edit, delete, query and can upload data to storage too(We're working to make possible to delete files too).
 The service functions:
 * ` fun addData(data: T, forcedID: String? = null)`_adds data to firestore, forcedID is used when you want to have a document with a specific ID._
 * ` fun editData(data:T)` _update current data on firestore_
